@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel", "Cython>=3.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rrdbnet"
+version = "0.1.0"
+description = "Lightweight Real-ESRGAN inference in pure PyTorch — no basicsr, no realesrgan."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Balrogbob"},
+]
+keywords = [
+    "esrgan", "real-esrgan", "super-resolution", "upscale",
+    "jpeg", "artifact-removal", "image-enhancement", "rrdbnet",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Cython",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.1",
+    "numpy>=1.26",
+    "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "Cython>=3.0",
+    "pytest>=7.0",
+]
+
+[project.scripts]
+rrdbnet = "rrdbnet.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/megacard/rrdbnet"
+Repository = "https://github.com/megacard/rrdbnet"
+Issues = "https://github.com/megacard/rrdbnet/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
