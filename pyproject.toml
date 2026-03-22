@@ -47,9 +47,9 @@ dev = [
 rrdbnet = "rrdbnet.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/megacard/rrdbnet"
-Repository = "https://github.com/megacard/rrdbnet"
-Issues = "https://github.com/megacard/rrdbnet/issues"
+Homepage = "https://github.com/balrogbob/rrdbnet"
+Repository = "https://github.com/balrogbob/rrdbnet"
+Issues = "https://github.com/balrogbob/rrdbnet/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
